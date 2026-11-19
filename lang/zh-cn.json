@@ -2,7 +2,10 @@
     "Signup": {
         "AllowNewUsersToSignup": "允许新用户注册",
         "AllowNewUsersToSignupDescription": "禁用此选项可阻止新注册。在你再次启用之前，任何人都无法注册。",
+        "AllowedEmailDomains": "允许的电子邮件域名",
+        "AllowedEmailDomainsDescription": "输入允许通过此插件创建访问权限的电子邮件域名列表。每行一个域名，允许使用字符 *。示例：evilcorp.com、*.evilcorp.com 将允许 john@intra.evilcorp.com 之类的电子邮件。留空则不应用任何限制。",
         "CancelSiteConfirm": "你确定要终止网站创建吗？",
+        "DisallowedEmailDomain": "无法使用此电子邮件注册，您的域名 %s 不被允许。允许的域名为：%s",
         "PluginDescription": "让新用户在你的Matomo实例上注册以追踪他们自己的网站。",
         "Signup": "创建一个账户"
     }
