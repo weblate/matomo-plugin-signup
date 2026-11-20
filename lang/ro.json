@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Permiteți înregistrarea utilizatorilor noi",
+        "AllowNewUsersToSignupDescription": "Dezactivați această opțiune pentru a bloca înregistrările noi. Nimeni nu se va putea înregistra până când nu o activați din nou.",
+        "AllowedEmailDomains": "Domenii de e-mail autorizate",
+        "AllowedEmailDomainsDescription": "Introduceți lista domeniilor de e-mail autorizate să creeze un acces din acest plugin. Câte un domeniu pe rând; caracterul * este permis. Exemplu: evilcorp.com, *.evilcorp.com va permite adrese de e-mail precum john@intra.evilcorp.com. Lăsați gol pentru a nu aplica nicio restricție.",
+        "CancelSiteConfirm": "Sigur doriți să anulați crearea site-ului?",
+        "DisallowedEmailDomain": "Nu vă puteți înregistra cu această adresă de e-mail, domeniul dumneavoastră %s nu este permis. Domeniile permise sunt: %s",
+        "PluginDescription": "Permiteți utilizatorilor noi să se înregistreze în instanța Matomo pentru a-și urmări propriul site.",
+        "Signup": "Creați un cont"
+    }
+}
