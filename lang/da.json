@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Tillad nye brugere at oprette en konto",
+        "AllowNewUsersToSignupDescription": "Deaktiver denne indstilling for at blokere oprettelse af nye konti. Ingen kan oprette en konto, før du aktiverer den igen.",
+        "AllowedEmailDomains": "Tilladte e-maildomæner",
+        "AllowedEmailDomainsDescription": "Angiv listen over e-maildomæner, der må oprette adgang via dette plugin. Ét domæne pr. linje. Tegnet * er tilladt. Eksempel: evilcorp.com, *.evilcorp.com tillader e-mailadresser som john@intra.evilcorp.com. Lad feltet være tomt for ikke at anvende nogen begrænsninger.",
+        "CancelSiteConfirm": "Er du sikker på, at du vil annullere oprettelsen af hjemmesiden?",
+        "DisallowedEmailDomain": "Du kan ikke oprette en konto med denne e-mailadresse. Dit domæne %s er ikke tilladt. Tilladte domæner er: %s",
+        "PluginDescription": "Lad nye brugere oprette en konto på din Matomo-instans for at spore deres egen hjemmeside.",
+        "Signup": "Opret en konto"
+    }
+}
