@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "מתן אפשרות למשתמשים חדשים להירשם",
+        "AllowNewUsersToSignupDescription": "השבתת אפשרות זו חוסמת הרשמה חדשה. לא יהיה ניתן להירשם עד להפעלתה מחדש.",
+        "AllowedEmailDomains": "דומיינים מורשים של דוא\"ל",
+        "AllowedEmailDomainsDescription": "יש להזין את רשימת דומייני הדוא\"ל המורשים ליצור גישה באמצעות תוסף זה. דומיין אחד בכל שורה, אפשר להשתמש בתו *. לדוגמה: evilcorp.com,‏ *.evilcorp.com יאפשרו כתובות כגון john@intra.evilcorp.com. כדי לא להחיל הגבלות, יש להשאיר את השדה ריק.",
+        "CancelSiteConfirm": "לבטל את יצירת האתר?",
+        "DisallowedEmailDomain": "לא ניתן להירשם עם כתובת דוא\"ל זו, הדומיין שלכם %s אינו מורשה. הדומיינים המורשים הם: %s",
+        "PluginDescription": "מאפשר למשתמשים חדשים להירשם להתקנת Matomo שלכם כדי לעקוב אחר האתר שלהם.",
+        "Signup": "יצירת חשבון"
+    }
+}
