@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Cho phép người dùng mới đăng ký",
+        "AllowNewUsersToSignupDescription": "Tắt tùy chọn này để chặn đăng ký mới. Không ai có thể đăng ký cho đến khi bạn bật lại.",
+        "AllowedEmailDomains": "Các tên miền email được phép",
+        "AllowedEmailDomainsDescription": "Nhập danh sách các tên miền email được phép tạo quyền truy cập qua tiện ích này. Mỗi dòng một tên miền, cho phép ký tự *. Ví dụ: evilcorp.com, *.evilcorp.com sẽ cho phép các email như john@intra.evilcorp.com. Để trống nếu không muốn áp dụng hạn chế.",
+        "CancelSiteConfirm": "Bạn có chắc muốn hủy tạo trang web không?",
+        "DisallowedEmailDomain": "Không thể đăng ký bằng email này vì tên miền %s của bạn không được phép. Các tên miền được phép là: %s",
+        "PluginDescription": "Cho phép người dùng mới đăng ký trên bản cài đặt Matomo của bạn để theo dõi trang web riêng của họ.",
+        "Signup": "Tạo tài khoản"
+    }
+}
