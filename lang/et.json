@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Luba uutel kasutajatel registreeruda",
+        "AllowNewUsersToSignupDescription": "Uute registreerumiste blokeerimiseks keela see valik. Keegi ei saa registreeruda enne, kui selle uuesti lubad.",
+        "AllowedEmailDomains": "Lubatud e-posti domeenid",
+        "AllowedEmailDomainsDescription": "Sisesta nende e-posti domeenide loend, mille kasutajad võivad selle lisatarkvara kaudu juurdepääsu luua. Üks domeen rea kohta, märk * on lubatud. Näide: evilcorp.com, *.evilcorp.com lubab selliseid e-posti aadresse nagu john@intra.evilcorp.com. Piirangute vältimiseks jäta tühjaks.",
+        "CancelSiteConfirm": "Kas oled kindel, et soovid veebilehe loomise tühistada?",
+        "DisallowedEmailDomain": "Selle e-posti aadressiga ei saa registreeruda, sest sinu domeen %s pole lubatud. Lubatud domeenid on: %s",
+        "PluginDescription": "Luba uutel kasutajatel oma Matomo eksemplaris registreeruda, et nad saaksid oma veebilehte jälgida.",
+        "Signup": "Loo konto"
+    }
+}
