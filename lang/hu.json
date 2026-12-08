@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Új felhasználók regisztrációjának engedélyezése",
+        "AllowNewUsersToSignupDescription": "Kapcsolja ki ezt a beállítást az új regisztrációk letiltásához. Senki sem regisztrálhat, amíg újra nem engedélyezi.",
+        "AllowedEmailDomains": "Engedélyezett e-mail-tartományok",
+        "AllowedEmailDomainsDescription": "Adja meg azon e-mail-tartományok listáját, amelyekből ezen a bővítményen keresztül hozzáférés hozható létre. Soronként egy tartományt adjon meg; a * karakter használható. Például az evilcorp.com és *.evilcorp.com engedélyezi az olyan e-mail-címeket, mint a john@intra.evilcorp.com. Hagyja üresen, ha nem szeretne korlátozást alkalmazni.",
+        "CancelSiteConfirm": "Biztosan megszakítja a webhely létrehozását?",
+        "DisallowedEmailDomain": "Ezzel az e-mail-címmel nem lehet regisztrálni, mert a(z) %s tartomány nem engedélyezett. Engedélyezett tartományok: %s",
+        "PluginDescription": "Lehetővé teszi, hogy új felhasználók regisztráljanak a Matomo-példányában saját webhelyük követéséhez.",
+        "Signup": "Fiók létrehozása"
+    }
+}
