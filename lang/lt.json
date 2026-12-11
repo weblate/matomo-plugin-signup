@@ -1,5 +1,12 @@
 {
     "Signup": {
+        "AllowNewUsersToSignup": "Leisti registruotis naujiems naudotojams",
+        "AllowNewUsersToSignupDescription": "Išjunkite šią parinktį, kad užblokuotumėte naujas registracijas. Niekas negalės užsiregistruoti, kol jos vėl neįjungsite.",
+        "AllowedEmailDomains": "Leidžiami el. pašto domenai",
+        "AllowedEmailDomainsDescription": "Įveskite el. pašto domenų, kuriems leidžiama kurti prieigą per šį įskiepį, sąrašą. Kiekvieną domeną įveskite atskiroje eilutėje. Leidžiamas simbolis *. Pavyzdys: evilcorp.com, *.evilcorp.com leis tokius el. pašto adresus kaip john@intra.evilcorp.com. Palikite tuščią, jei nenorite taikyti apribojimų.",
+        "CancelSiteConfirm": "Ar tikrai norite atšaukti svetainės kūrimą?",
+        "DisallowedEmailDomain": "Negalite užsiregistruoti su šiuo el. pašto adresu: jūsų domenas %s neleidžiamas. Leidžiami domenai: %s",
+        "PluginDescription": "Leiskite naujiems naudotojams registruotis jūsų Matomo egzemplioriuje ir sekti savo svetaines.",
         "Signup": "Sukurti paskyrą"
     }
 }
