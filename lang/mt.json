@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Ippermetti lil utenti ġodda jirreġistraw",
+        "AllowNewUsersToSignupDescription": "Iddiżattiva din l-għażla biex timblokka reġistrazzjonijiet ġodda. Ħadd mhu se jkun jista' jirreġistra sakemm terġa' tattivaha.",
+        "AllowedEmailDomains": "Dominji tal-email awtorizzati",
+        "AllowedEmailDomainsDescription": "Daħħal il-lista tad-dominji tal-email awtorizzati biex joħolqu aċċess minn dan il-plugin. Dominju wieħed f'kull linja, il-karattru * huwa permess. Eżempju: evilcorp.com, *.evilcorp.com jippermettu emails bħal john@intra.evilcorp.com. Ħallih vojt biex ma tapplika l-ebda restrizzjoni.",
+        "CancelSiteConfirm": "Żgur li trid tikkanċella l-ħolqien tas-sit?",
+        "DisallowedEmailDomain": "Ma tistax tirreġistra b'din l-email, id-dominju tiegħek %s mhuwiex permess. Id-dominji permessi huma: %s",
+        "PluginDescription": "Ħalli lil utenti ġodda jirreġistraw fl-istanza ta' Matomo tiegħek biex jittraċċaw is-sit tagħhom stess.",
+        "Signup": "Oħloq kont"
+    }
+}
