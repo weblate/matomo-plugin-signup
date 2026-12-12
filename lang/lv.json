@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Atļaut jauniem lietotājiem reģistrēties",
+        "AllowNewUsersToSignupDescription": "Atspējojiet šo opciju, lai bloķētu jaunu reģistrāciju. Neviens nevarēs reģistrēties, līdz atkal to iespējosiet.",
+        "AllowedEmailDomains": "Atļautie e-pasta domēni",
+        "AllowedEmailDomainsDescription": "Ievadiet to e-pasta domēnu sarakstu, kuriem atļauts izveidot piekļuvi no šī spraudņa. Katru domēnu norādiet atsevišķā rindā; rakstzīme * ir atļauta. Piemērs: evilcorp.com, *.evilcorp.com atļaus tādas e-pasta adreses kā john@intra.evilcorp.com. Atstājiet tukšu, lai nepiemērotu ierobežojumus.",
+        "CancelSiteConfirm": "Vai tiešām vēlaties atcelt vietnes izveidi?",
+        "DisallowedEmailDomain": "Nevar reģistrēties ar šo e-pasta adresi, jo jūsu domēns %s nav atļauts. Atļautie domēni: %s",
+        "PluginDescription": "Ļaujiet jauniem lietotājiem reģistrēties jūsu Matomo instancē, lai uzskaitītu savas vietnes.",
+        "Signup": "Izveidot kontu"
+    }
+}
