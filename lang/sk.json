@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Povoliť registráciu nových používateľov",
+        "AllowNewUsersToSignupDescription": "Vypnutím tejto možnosti zablokujete nové registrácie. Kým ju znova nezapnete, nikto sa nebude môcť zaregistrovať.",
+        "AllowedEmailDomains": "Povolené e-mailové domény",
+        "AllowedEmailDomainsDescription": "Zadajte zoznam e-mailových domén, z ktorých je povolené vytvoriť prístup pomocou tohto pluginu. Každú doménu zadajte na samostatný riadok. Znak * je povolený. Príklad: evilcorp.com, *.evilcorp.com povolia e-mailové adresy ako john@intra.evilcorp.com. Ak chcete registráciu bez obmedzení, nechajte pole prázdne.",
+        "CancelSiteConfirm": "Naozaj chcete zrušiť vytvorenie webu?",
+        "DisallowedEmailDomain": "S touto e-mailovou adresou sa nemožno zaregistrovať, pretože vaša doména %s nie je povolená. Povolené domény sú: %s",
+        "PluginDescription": "Umožnite novým používateľom zaregistrovať sa vo vašej inštancii Matomo a sledovať vlastný web.",
+        "Signup": "Vytvoriť účet"
+    }
+}
