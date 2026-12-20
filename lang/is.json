@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Leyfa nýjum notendum að skrá sig",
+        "AllowNewUsersToSignupDescription": "Gerðu þennan valkost óvirkan til að loka fyrir nýskráningar. Enginn getur skráð sig fyrr en þú virkjar hann aftur.",
+        "AllowedEmailDomains": "Leyfð netfangalén",
+        "AllowedEmailDomainsDescription": "Sláðu inn lista yfir netfangalén sem mega stofna aðgang í gegnum þessa íbót. Eitt lén í hverja línu, stafurinn * er leyfður. Dæmi: evilcorp.com, *.evilcorp.com leyfir netföng eins og john@intra.evilcorp.com. Hafðu autt til að beita engum takmörkunum.",
+        "CancelSiteConfirm": "Ertu viss um að þú viljir hætta við að búa til vefinn?",
+        "DisallowedEmailDomain": "Ekki er hægt að skrá sig með þessu netfangi, lénið þitt %s er ekki leyft. Leyfð lén eru: %s",
+        "PluginDescription": "Leyfðu nýjum notendum að skrá sig í Matomo uppsetninguna þína til að rekja sína eigin vefi.",
+        "Signup": "Búa til reikning"
+    }
+}
