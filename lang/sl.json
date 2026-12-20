@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Dovoli registracijo novih uporabnikov",
+        "AllowNewUsersToSignupDescription": "Onemogočite to možnost, da preprečite nove registracije. Nihče se ne bo mogel registrirati, dokler je znova ne omogočite.",
+        "AllowedEmailDomains": "Dovoljene e-poštne domene",
+        "AllowedEmailDomainsDescription": "Vnesite seznam e-poštnih domen, ki lahko prek tega vtičnika ustvarijo dostop. Ena domena na vrstico; znak * je dovoljen. Primer: evilcorp.com, *.evilcorp.com dovoljuje naslove, kot je john@intra.evilcorp.com. Za uporabo brez omejitev pustite prazno.",
+        "CancelSiteConfirm": "Ali res želite preklicati ustvarjanje spletnega mesta?",
+        "DisallowedEmailDomain": "Registracija s tem e-poštnim naslovom ni mogoča, ker vaša domena %s ni dovoljena. Dovoljene domene so: %s",
+        "PluginDescription": "Novim uporabnikom omogoča registracijo v vaši namestitvi Matomo za sledenje lastnim spletnim mestom.",
+        "Signup": "Ustvari račun"
+    }
+}
