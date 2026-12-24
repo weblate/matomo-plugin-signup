@@ -1,1 +1,12 @@
-{}
+{
+    "Signup": {
+        "AllowNewUsersToSignup": "Permitir que se rexistren usuarios novos",
+        "AllowNewUsersToSignupDescription": "Desactive esta opción para bloquear os rexistros novos. Ninguén poderá rexistrarse ata que a active de novo.",
+        "AllowedEmailDomains": "Dominios de correo electrónico autorizados",
+        "AllowedEmailDomainsDescription": "Introduza a lista de dominios de correo electrónico autorizados para crear un acceso con este complemento. Un dominio por liña; permítese o carácter *. Exemplo: evilcorp.com, *.evilcorp.com permitirá correos como john@intra.evilcorp.com. Déixeo baleiro para non aplicar ningunha restrición.",
+        "CancelSiteConfirm": "Seguro que quere cancelar a creación do sitio?",
+        "DisallowedEmailDomain": "Non se pode rexistrar con este correo electrónico: o seu dominio %s non está permitido. Os dominios permitidos son: %s",
+        "PluginDescription": "Permita que os usuarios novos se rexistren na súa instancia de Matomo para seguir o seu propio sitio.",
+        "Signup": "Crear unha conta"
+    }
+}
